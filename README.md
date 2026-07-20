@@ -54,12 +54,7 @@ The library can be installed directly from the Arduino IDE Library Manager or th
 
 ## Getting Started
 
-### Clone the Repository
-
-```bash
-git clone https://github.com/yourusername/ESP32-Obstacle-Avoidance-Robot.git
-cd ESP32-Obstacle-Avoidance-Robot
-```
+---
 
 ### Upload the Program
 
@@ -145,8 +140,4 @@ ESP32-Obstacle-Avoidance-Robot/
 - Camera-assisted navigation
 - LiDAR integration for advanced mapping
 
----
 
-## License
-
-This project is intended for educational and learning purposes.
